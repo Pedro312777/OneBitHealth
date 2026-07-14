@@ -1,50 +1,100 @@
-# Welcome to your Expo app 👋
+# 🩺 OneBitHealth
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+O **OneBitHealth** é um aplicativo mobile desenvolvido em **React Native** com **Expo**, criado como parte dos estudos de desenvolvimento mobile. O aplicativo permite calcular o Índice de Massa Corporal (IMC) de forma rápida e intuitiva, oferecendo uma interface simples e uma boa experiência ao usuário.
 
-## Get started
+## 📱 Funcionalidades
 
-1. Install dependencies
+- Cálculo do Índice de Massa Corporal (IMC);
+- Validação dos campos obrigatórios;
+- Vibração do dispositivo ao tentar calcular com campos vazios;
+- Limpeza automática dos campos após o cálculo;
+- Botão dinâmico para realizar um novo cálculo;
+- Interface responsiva e intuitiva;
+- Fechamento automático do teclado ao tocar fora dos campos de texto.
 
-   ```bash
-   npm install
-   ```
+## 🚀 Tecnologias Utilizadas
 
-2. Start the app
+- React Native
+- Expo
+- JavaScript (ES6+)
+- React Hooks (`useState`)
+- API `Vibration` do React Native
+- Componentes personalizados
+- StyleSheet
 
-   ```bash
-   npx expo start
-   ```
+## 📂 Estrutura do Projeto
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+OneBitHealth/
+│
+├── app/
+│
+├── src/
+│   ├── components/
+│   │   ├── Form/
+│   │   ├── Main/
+│   │   ├── ResultImc/
+│   │   └── Title/
+│   │
+│   └── assets/
+│
+├── package.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## ⚙️ Como Executar o Projeto
 
-## Learn more
+### Clone o repositório
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+git clone https://github.com/Pedro312777/OneBitHealth.git
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Entre na pasta
 
-## Join the community
+```bash
+cd OneBitHealth
+```
 
-Join our community of developers creating universal apps.
+### Instale as dependências
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+ou
+
+```bash
+npm install
+```
+
+### Execute o projeto
+
+```bash
+npx expo start
+```
+
+Depois, basta abrir o aplicativo **Expo Go** no celular ou executar em um emulador.
+
+## 🎯 Objetivo do Projeto
+
+Este projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais do desenvolvimento mobile utilizando React Native, como:
+
+- Componentização;
+- Gerenciamento de estado com Hooks;
+- Manipulação de eventos;
+- Validação de formulários;
+- Estilização com StyleSheet;
+- Organização de componentes;
+- Experiência do usuário (UX).
+
+## 👨‍💻 Autor
+
+**José Pedro da Silva Morais**
+
+- GitHub: https://github.com/Pedro312777
+- LinkedIn: https://www.linkedin.com/in/josepedro-dev/
+
+---
+
+⭐ Caso tenha gostado do projeto, deixe uma estrela no repositório!

@@ -94,8 +94,12 @@ Este projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais 
 
 Graduado em Análise e Desenvolvimento de Sistemas.
 
-- GitHub: https://github.com/Pedro312777
+---
+
+## 📫 Contato
+
 - LinkedIn: https://www.linkedin.com/in/josepedro-dev/
+- Email: josepedrointeligencia@gmail.com
 
 ---
 

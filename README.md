@@ -92,7 +92,7 @@ Este projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais 
 
 **José Pedro da Silva Morais**
 
-Graduado em Análise e Desenvolvimento de Sistemas.
+🎓 Graduado em Análise e Desenvolvimento de Sistemas.
 
 ---
 
